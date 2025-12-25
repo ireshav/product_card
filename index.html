@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>🛒 Product Card</h2>
+
+    <div class="form-group">
+      <input type="text" id="productName" placeholder="Product Name" />
+      <input type="number" id="productPrice" placeholder="Price (Rs.)" />
+      <input type="text" id="productCategory" placeholder="Category" />
+      <button id="addBtn">Add Product</button>
+    </div>
+
+    <h3>Product List</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="productList"></tbody>
+    </table>
+  </div>
+
+  <!-- View Modal -->
+  <div id="viewModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>Product Details</h3>
+      <p><strong>Name:</strong> <span id="viewName"></span></p>
+      <p><strong>Category:</strong> <span id="viewCategory"></span></p>
+      <p><strong>Price:</strong> Rs. <span id="viewPrice"></span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
